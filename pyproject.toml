@@ -43,7 +43,7 @@ uiucprescon_beta_workflows = 'speedwagon_uiucprescon.beta_workflows'
 test = ["pytest>7", "pytest-mock"]
 test-gui = ["pytest-qt", {include-group = "test"}]
 code-style = ["pydocstyle", "flake8"]
-docs = ["sphinx"]
+docs = ["sphinx; python_version>'3.12'"]
 tox = ['tox']
 tox-uv = [
     {include-group = "tox"},
